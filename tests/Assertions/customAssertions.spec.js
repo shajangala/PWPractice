@@ -16,9 +16,9 @@ test('custom Assertion1',async({page})=>
 expect.extend({
     toBeEven(number)
       {
-         const result= number%2===0;
+         const pass= number%2===0;
          return {
-            pass:result,
+            pass:pass,
             message:()=> `The number ${number} is ${pass?'':'not '} even.`,
          };
            

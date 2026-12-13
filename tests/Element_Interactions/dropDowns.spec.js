@@ -25,7 +25,7 @@ test('Custom (Bootstrap) dropdown',async({page})=>
    await page.goto('https://demoqa.com/select-menu');
    await page.locator('#withOptGroup').click();
    await page.getByText('Group 2, option 1',{exact:true}).click();
-   await expect(page.locator('#withOptGroup')).toContainText('Group 2, option 1')
+   await expect(page.locator('#withOptGroup')).toContainText('Group 2, option 1');
    // await page.locator('#withOptGroup').selectOption('Group 2, option 1');
 });
 
