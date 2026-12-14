@@ -1,4 +1,4 @@
-// states- In playwright we have visible, hidden, attatched and detached for checking this we use waitFor().
+// states- In playwright we have visible, hidden, attached and detached for checking this we use waitFor().
 
 import {test,expect} from '@playwright/test';
 
