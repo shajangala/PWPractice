@@ -17,6 +17,6 @@ test('Explicit wait2',async({page})=>
       await page.goto('https://the-internet.herokuapp.com/dynamic_loading/2');
       await page.waitForLoadState('domcontentloaded');
       await page.getByRole('button',{name:'Start'}).click();
-      await page.locator('#loading').waitFor({state:'hidden'});
+      await page.locator('#loading').waitFor({state:'hidden',timeout:1000});
       await expect(page.locator('#finish').getByRole('heading',{name:'Hello World!'})).toBeVisible();
 });
